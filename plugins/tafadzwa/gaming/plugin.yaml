@@ -1,0 +1,11 @@
+plugin:
+    name: 'tafadzwa.gaming::lang.plugin.name'
+    description: 'tafadzwa.gaming::lang.plugin.description'
+    author: Tafadzwa
+    icon: oc-icon-leaf
+    homepage: ''
+navigation:
+    main-menu-item:
+        label: Gaming
+        url: tafadzwa/gaming/gaming
+        icon: icon-leaf

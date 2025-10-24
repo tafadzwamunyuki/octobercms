@@ -1,0 +1,11 @@
+name: Gaming
+modelClass: Tafadzwa\Gaming\Models\Gamin
+form: $/tafadzwa/gaming/models/gamin/fields.yaml
+defaultRedirect: tafadzwa/gaming/gaming
+create:
+    redirect: 'tafadzwa/gaming/gaming/update/:id'
+    redirectClose: tafadzwa/gaming/gaming
+update:
+    redirect: tafadzwa/gaming/gaming
+    redirectClose: tafadzwa/gaming/gaming
+preview: {  }

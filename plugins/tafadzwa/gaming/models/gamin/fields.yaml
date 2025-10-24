@@ -1,0 +1,13 @@
+fields:
+    name:
+        label: Name
+        span: full
+        type: text
+    genre:
+        label: Genre
+        span: full
+        type: text
+    year:
+        label: Year
+        span: full
+        type: text

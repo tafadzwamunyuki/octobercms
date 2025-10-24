@@ -1,0 +1,16 @@
+url = "/gaming"
+layout = "default"
+title = "Gaming"
+
+[builderList]
+modelClass = "Tafadzwa\Gaming\Models\Gamin"
+scope = "-"
+scopeValue = "{{ :scope }}"
+displayColumn = "name"
+noRecordsMessage = "No records found"
+detailsPage = "-"
+detailsUrlParameter = "id"
+pageNumber = "{{ :page }}"
+==
+
+{% component 'builderList' %}
